@@ -55,7 +55,7 @@ const About = () => {
                 Passionate Developer Building Digital Solutions
               </h3>
               <p className="text-sm sm:text-base text-light-gray dark:text-light-gray leading-relaxed">
-                I'm a second-year Information Technology undergraduate specializing in Artificial Intelligence at Sri Lanka Institute of Information Technology (SLIIT), one of Sri Lanka's leading private universities for IT education.
+                I'm a third-year Information Technology undergraduate specializing in Artificial Intelligence at Sri Lanka Institute of Information Technology (SLIIT), one of Sri Lanka's leading private universities for IT education.
               </p>
               <p className="text-sm sm:text-base text-light-gray dark:text-light-gray leading-relaxed">
                 With a strong interest in AI/ML, full-stack development, and modern UI-driven systems, I enjoy building practical, real-world solutions through hands-on projects. My experience includes developing machine learning models, web-based platforms, and smart IoT systems using technologies such as Python, Java, React, and ESP32.
@@ -97,7 +97,7 @@ const About = () => {
                   <span className="text-light-gray dark:text-light-gray mt-1 text-lg">🟢</span>
                   <div>
                     <p className="text-xs sm:text-sm text-dark-gray dark:text-dark-gray">Current status</p>
-                    <p className="text-sm sm:text-base text-light-gray dark:text-light-gray">2 Year 2 Semester(Completed)</p>
+                    <p className="text-sm sm:text-base text-light-gray dark:text-light-gray">3 Year 2 Semester</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
